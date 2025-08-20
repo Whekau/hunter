@@ -22,16 +22,16 @@ Der Spieler würfelt ebenfalls. Wer das höchste Ergebnis erzielt, gewinnt. Bei 
 
 ### Werte
 
-**Beruf**
-Der Beruf des Charakters kann einen W6 zu einer Probe beisteuern, falls die Expertise des Berufs in Frage kommt. Berufe können auch im Kampf einen W6 zu einer Probe beisteuern, wenn sie zur Aktion passen.
+**[[Beruf]]**
+Ein Beruf umfasst zwei Skills. Wenn diese Skills bei einer Probe helfen könnten wird ein W6 zu dieser Probe beigesteuert.
 
-**Drive**
+**[[Drive]]**
 The Drive motivates how Hunters act against the supernatural.
 
-**Creed**
+**[[Creed]]**
 Creed is how Hunters approach their quarry- their _modus operandi_, tools they use during the Hunt, as well as their general outlook and social component.
 
-**Bonds**
+**[[Bonds]]**
 Bonds sind Menschen, die dem Charakter nahestehen. Ein Charakter kann ein bis drei Bonds gleichzeitig besitzen.
 
 **Verletzung**
