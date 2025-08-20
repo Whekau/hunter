@@ -6,7 +6,6 @@ title: Hunter
 	* [[Charakterbogen]]
 	* [[Creed]]
 	* [[Drive]]
-	* [[Edge]]
 	* [[Lexikon]]
 	* [[Regelwerk]]
 	* [[Waffen]]

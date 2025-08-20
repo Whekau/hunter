@@ -31,9 +31,6 @@ The Drive motivates how Hunters act against the supernatural.
 **Creed**
 Creed is how Hunters approach their quarry- their _modus operandi_, tools they use during the Hunt, as well as their general outlook and social component.
 
-**Edge**
-Edges are a representation of a wide variety of advantages that put Hunters above the average person when dealing with the supernatural.
-
 **Bonds**
 Bonds sind Menschen, die dem Charakter nahestehen. Ein Charakter kann ein bis drei Bonds gleichzeitig besitzen.
 

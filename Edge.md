@@ -1,3 +1,4 @@
+Edges are a representation of a wide variety of advantages that put Hunters above the average person when dealing with the supernatural.
 ### Assets
 Asset Edges represent access to items, tools, or contacts that a typical private citizen wouldn't be able to obtain.
 
