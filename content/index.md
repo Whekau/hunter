@@ -1,6 +1,12 @@
 ---
-title: Welcome to Quartz
+title: Hunter
 ---
-
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+**Inhaltsverzeichnis**
+* Regeln:
+	* [[Charakterbogen]]
+	* [[Creed]]
+	* [[Drive]]
+	* [[Edge]]
+	* [[Lexikon]]
+	* [[Regelwerk]]
+	* [[Waffen]]
